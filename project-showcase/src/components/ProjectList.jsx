@@ -1,24 +1,19 @@
-
 import ProjectItem from "./ProjectItem";
 
 function ProjectList({ projects }) {
+  if (!projects || projects.length === 0) {
+    return <p>No projects found.</p>;
+  }
+
   return (
-    <section className="project-list-section">
-      {projects.length > 0 ? (
-        <div className="project-list">
-          {projects.map((project) => (
-            <ProjectItem
-              key={project.id}
-              project={project}
-            />
-          ))}
-        </div>
-      ) : (
-        <p className="no-projects">
-          No projects found.
-        </p>
-      )}
-    </section>
+    <div className="project-list">
+      {projects.map((project) => (
+        <ProjectItem
+          key={project.id}
+          project={project}
+        />
+      ))}
+    </div>
   );
 }
 

@@ -1,5 +1,4 @@
 import { useState } from "react";
-
 function ProjectForm({ onAddProject }) {
   const [title, setTitle] = useState("");
   const [description, setDescription] = useState("");
@@ -28,6 +27,8 @@ function ProjectForm({ onAddProject }) {
         setTitle("");
         setDescription("");
       }
+    } catch (error) {
+      console.error("Error adding project:", error);
     } finally {
       setSubmitting(false);
     }
@@ -40,7 +41,6 @@ function ProjectForm({ onAddProject }) {
       <form className="project-form" onSubmit={handleSubmit}>
         <div className="form-group">
           <label htmlFor="title">Title</label>
-
           <input
             type="text"
             id="title"
@@ -52,7 +52,6 @@ function ProjectForm({ onAddProject }) {
 
         <div className="form-group">
           <label htmlFor="description">Description</label>
-
           <textarea
             id="description"
             value={description}
