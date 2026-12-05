@@ -33,7 +33,7 @@ function ProjectForm ({onAddProject}) {
         <section className="project-form-section">
             <h2>Add New project</h2>
 
-            <form className="project-form" onsubmit={handleSubmit}>
+            <form className="project-form" onSubmit={handleSubmit}>
                 <div className="form-group">
                     <label htmlFor="title">Title</label>
                     <input 

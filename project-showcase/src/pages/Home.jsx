@@ -51,7 +51,7 @@ const filteredProjects = projects.filter((project) =>
 
         <section className="project-list-wrapper">
           <SearchBar searchTerm = {searchTerm}
-          onsearch={setSearchTerm}/>
+          onSearchChange={setSearchTerm}/>
           <ProjectList projects={filteredProjects} />
         </section>
       </main>
