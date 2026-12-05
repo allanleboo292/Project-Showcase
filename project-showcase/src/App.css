@@ -185,3 +185,21 @@
   font-size: 18px;
   color: #666;
 }
+.loading {
+  padding: 25px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.error-message {
+  padding: 15px;
+  margin: 15px;
+  color: #b91c1c;
+  background-color: #fee2e2;
+  border-radius: 8px;
+}
+
+.project-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
