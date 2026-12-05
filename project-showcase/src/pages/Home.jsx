@@ -3,9 +3,10 @@ import Header from "../components/Header";
 import ProjectForm from "../components/ProjectForm";
 import SearchBar from "../components/SearchBar";
 import ProjectList from "../components/ProjectList";
+import { useState } from "react";
 
 function Home() {
-  const projects = [
+  const [projects, setProjects] = useState([
     {
       id: 1,
       title: "Project 1",
@@ -24,18 +25,34 @@ function Home() {
       description: "Description of the project",
       image: "https://placehold.co/120x120",
     },
-  ];
+  ]);
 
+//   store search inpt
+const [searchTerm, setSearchTerm] = useState("");
+
+// Add a new project
+
+function handleAddProject(newProject) {
+    setProjects((prevProjects) => [...prevProjects, newProject]);
+}
+
+// filter projects
+
+const filteredProjects = projects.filter((project) =>
+    project.title.toLowerCase().includes(searchTerm.toLowerCase()) ||
+    project.description.toLowerCase().includes(searchTerm.toLowerCase())
+  );
   return (
     <>
       <Header />
 
       <main className="container">
-        <ProjectForm />
+        <ProjectForm onAddProject={handleAddProject} />
 
         <section className="project-list-wrapper">
-          <SearchBar />
-          <ProjectList projects={projects} />
+          <SearchBar searchTerm = {searchTerm}
+          onsearch={setSearchTerm}/>
+          <ProjectList projects={filteredProjects} />
         </section>
       </main>
     </>

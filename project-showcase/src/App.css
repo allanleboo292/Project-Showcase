@@ -179,3 +179,9 @@
     width: 100%;
   }
 }
+.no-projects {
+  text-align: center;
+  padding: 30px;
+  font-size: 18px;
+  color: #666;
+}
