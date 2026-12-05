@@ -1,21 +1,22 @@
+
 {
   "projects": [
     {
       "id": "1",
-      "title": "Project 1",
-      "description": "Description of the project",
+      "title": "Portfolio Website",
+      "description": "A personal website showcasing my development projects and technical skills.",
       "image": "https://placehold.co/120x120"
     },
     {
       "id": "2",
-      "title": "Project 2",
-      "description": "Description of the project",
+      "title": "Healthcare Management System",
+      "description": "A system designed to simplify healthcare service management.",
       "image": "https://placehold.co/120x120"
     },
     {
       "id": "3",
-      "title": "Project 3",
-      "description": "Description of the project",
+      "title": "Task Management App",
+      "description": "An application for organizing tasks and tracking daily activities.",
       "image": "https://placehold.co/120x120"
     }
   ]
