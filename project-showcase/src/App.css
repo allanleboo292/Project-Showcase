@@ -1,0 +1,181 @@
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Header */
+
+.app-header {
+  text-align: center;
+  padding: 30px 20px;
+  border-bottom: 1px solid #222;
+}
+
+.app-header h1 {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+/* Main container */
+
+.container {
+  max-width: 1000px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+/* Add project form */
+
+.project-form-section {
+  border: 1.5px solid #222;
+  border-radius: 10px;
+  padding: 30px;
+  margin-bottom: 40px;
+}
+
+.project-form-section h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.project-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-group label {
+  font-size: 22px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  border: 1.5px solid #222;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 18px;
+}
+
+.form-group textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+.project-form button {
+  width: 190px;
+  padding: 12px;
+  border: 1.5px solid #222;
+  border-radius: 10px;
+  background: white;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.project-form button:hover {
+  background-color: #eeeeee;
+}
+
+/* Project listing */
+
+.project-list-wrapper {
+  border: 1.5px solid #222;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.search-container {
+  padding: 20px;
+  border-bottom: 1px solid #222;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1.5px solid #222;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.project-list {
+  padding: 20px 30px;
+}
+
+.project-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 10px 5px;
+  margin-bottom: 15px;
+}
+
+.project-item:last-child {
+  margin-bottom: 0;
+}
+
+.project-item img {
+  width: 115px;
+  height: 115px;
+  object-fit: cover;
+  border: 1.5px solid #222;
+  border-radius: 10px;
+}
+
+.project-info h3 {
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.project-info p {
+  font-size: 19px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 600px) {
+  .app-header h1 {
+    font-size: 25px;
+  }
+
+  .container {
+    margin: 25px auto;
+    padding: 0 12px;
+  }
+
+  .project-form-section {
+    padding: 20px;
+  }
+
+  .project-form-section h2 {
+    font-size: 27px;
+  }
+
+  .project-item {
+    gap: 15px;
+  }
+
+  .project-item img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .project-info h3 {
+    font-size: 20px;
+  }
+
+  .project-info p {
+    font-size: 15px;
+  }
+
+  .project-form button {
+    width: 100%;
+  }
+}
